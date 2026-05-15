@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(qiuzhi-skill-creator)",
+      "PowerShell(python \"D:\\\\Math_Modeling\\\\舆论领袖\\\\.claude\\\\skills\\\\qiuzhi-skill-creator\\\\scripts\\\\init_skill.py\" paper-method-extractor --path \"D:\\\\Math_Modeling\\\\舆论领袖\\\\.claude\\\\skills\")",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}

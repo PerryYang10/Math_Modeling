@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Environment & secrets
+.env
+.env.local
+
+# Large data / outputs
+*.csv
+*.xlsx
+*.mat
+*.pkl
+
+# Jupyter notebook outputs (optional, keep cell outputs clean)
+# *.ipynb
+
+# Temporary files
+*.tmp
+*.log
